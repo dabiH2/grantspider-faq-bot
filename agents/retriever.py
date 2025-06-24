@@ -25,12 +25,13 @@ vectorstore_dir = get_config("vectorstore", "persist_dir", "vectorstores")
 retriever_model = get_config("llm", "retriever.model", "gpt-4-turbo")
 retriever_temp = get_config("llm", "retriever.temperature", 0.0)
 retriever_k = get_config("retriever", "top_k", 8)
+data_dir = get_config("ingestion", "data_dir", "data/GS_grant_sample")
 
 
 # ────────────────────────────────
 # Hash for vectorstore
 config_hash = hashlib.md5(
-    f"{chunk_size}_{chunk_overlap}_{embedding_model_name}".encode()
+    f"{chunk_size}_{chunk_overlap}_{embedding_model_name}_{data_dir}".encode()
 ).hexdigest()
 VECTORSTORE_PATH = Path(vectorstore_dir) / f"chroma_index_{config_hash}"
 
