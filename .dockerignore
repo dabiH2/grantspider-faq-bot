@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+env/
+
+# System files
+.DS_Store
+
+# IDEs and tools
+.vscode/
+.idea/
+
+# Other
+*.log
+*.db
+*.sqlite3
+*.pkl
+*.cache
+vectorstores/
+chats/
