@@ -18,7 +18,7 @@ A multi-agent LangGraph-powered assistant to semantically search and reason over
 ## ⚙️ Installation (Manual)
 
 ```bash
-git clone https://github.com/yourname/grantspider-faq-bot.git
+git clone https://github.com/dabiH2/grantspider-faq-bot.git
 cd grantspider-faq-bot
 python -m venv venv
 source venv/bin/activate  # or venv-win\Scripts\activate on Windows
