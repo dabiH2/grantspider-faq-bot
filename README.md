@@ -77,12 +77,7 @@ Includes:
 
 ## 🧠 Ingesting Documents
 
-Place your grant PDFs in:
-
-```
-data/GS_grant_sample/
-```
-
+Place your grant PDFs in the data folder and update the path in the config file.
 Then run:
 
 ```bash
