@@ -7,3 +7,7 @@ chats/
 .cache/
 nltk_data/
 *.pdf
+
+*.bundle
+.env
+.env.*
